@@ -1,0 +1,49 @@
+1. Export JAR File (After Writing Code)
+Right click on project root folder
+Click Export → Java → JAR file
+Give name: wordcount.jar
+📌 2. Check JAR File in Terminal
+Bash
+ls
+👉 Shows all files (check your .jar file)
+Bash
+pwd
+👉 Shows current directory
+Example:
+Bash
+/home/cloudera
+📌 3. Create a Text File
+Bash
+cat > /home/cloudera/processfile.txt
+👉 Type your data:
+
+Prerana
+Hello Hadoop
+Big Data
+👉 Press:
+
+Ctrl + D   (to save & exit)
+📌 4. Check File Content
+Bash
+cat /home/cloudera/processfile.txt
+📌 5. Create Folder in HDFS
+Bash
+hdfs dfs -mkdir /inputfolder
+📌 6. Move File to Hadoop (HDFS)
+Bash
+hdfs dfs -put /home/cloudera/processfile.txt /inputfolder/
+📌 7. Check File in HDFS
+Bash
+hdfs dfs -ls /inputfolder
+📌 8. View File Content in HDFS
+Bash
+hdfs dfs -cat /inputfolder/processfile.txt
+📌 9. Run WordCount JAR File
+Bash
+hadoop jar /home/cloudera/wordcount.jar WordCount /inputfolder/processfile.txt /output
+📌 10. Check Output Folder
+Bash
+hdfs dfs -ls /output
+📌 11. View Output Result
+Bash
+hdfs dfs -cat /output/part-r-00000

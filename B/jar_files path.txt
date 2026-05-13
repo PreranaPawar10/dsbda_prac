@@ -1,0 +1,14 @@
+Add external archive -> other location -> computer -> usr -> local -> hadoop -> share -> hadoop
+->1)hdfs-> hadoop-hdfs-3.3.6.jar
+
+    hadoop-hdfs-client-3.3.6.jar
+2. MapReduce JARs
+
+   hadoop-mapreduce-client-common-3.3.6.jar
+
+hadoop-mapreduce-client-core-3.3.6.jar
+
+hadoop-mapreduce-client-jobclient-3.3.6.jar
+
+3. Common JARs
+hadoop-common-3.3.6.jar

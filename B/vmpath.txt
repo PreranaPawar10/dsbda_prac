@@ -1,0 +1,44 @@
+Open VirtualBox
+Select your Cloudera VM
+Click Settings
+Go to Shared Folders
+Click + icon (Add Shared Folder)
+
+Choose folder from Windows
+Example:
+
+D:\HadoopFiles
+Tick:
+✅ Auto Mount
+✅ Make Permanent
+Click OK
+
+open VM 
+
+Open Terminal in Cloudera
+Check shared folder using:
+ls /media
+
+STEP 5: Copy File to Home/Desktop
+Example:
+cp /media/sf_HadoopFiles/data.csv ~/
+OR
+cp /media/sf_HadoopFiles/data.csv /home/cloudera/Desktop/
+
+If Permission Denied Error Comes
+Run:
+sudo usermod -aG vboxsf cloudera
+Then restart VM.
+
+To Verify File
+Run:
+ls
+or
+pwd
+
+go to file left top
+open loac
+put loc /media/sf_data
+
+open as display
+
